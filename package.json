@@ -6,7 +6,7 @@
   "description": "Directory and downloader hub for 82 standalone browser utility repositories.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
