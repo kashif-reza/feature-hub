@@ -202,7 +202,7 @@ export default function App() {
             <div>
               <div className="inline-flex items-center gap-2 rounded-full bg-primary px-3.5 py-1 text-xs font-semibold text-primary-foreground">
                 <Layers className="h-3.5 w-3.5" />
-                {TOOLS.length} Standalone Repositories
+                {TOOLS.length} Standalone Tools
               </div>
               <h1 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
                 {HUB_CONFIG.siteTitle}
@@ -390,8 +390,8 @@ export default function App() {
             {filteredTools.map((tool) => {
               const Icon = getToolIcon(tool.iconName);
               const isSelected = selectedSlugs.has(tool.slug);
-              const repoUrl = buildGitHubRepoUrl(githubUsername, tool.slug);
-              const liveUrl = buildLiveSiteUrl(githubUsername, tool.slug);
+              const repoUrl = buildGitHubRepoUrl(githubUsername, tool.categorySlug);
+              const liveUrl = buildLiveSiteUrl(githubUsername, tool.categorySlug);
 
               return (
                 <article
