@@ -4,6 +4,16 @@ A searchable directory for **82 standalone browser utilities**, organized into f
 
 > **Portfolio highlight:** This project brings together a collection of focused web utilities for everyday file, data, business, development, and student tasks.
 
+## Live demo
+
+**[Open Feature Hub](https://feature-hub-theta.vercel.app/)**
+
+## Preview
+
+![Feature Hub preview](https://feature-hub-theta.vercel.app/og-image.png)
+
+> This is the project's existing social-preview graphic, not a captured screenshot of the running interface. A real UI screenshot can be added once one is captured.
+
 ## Explore the collections
 
 | Collection | Tools | What you'll find |
